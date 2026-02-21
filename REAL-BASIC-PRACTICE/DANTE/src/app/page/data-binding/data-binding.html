@@ -1,0 +1,22 @@
+<p>data-binding works!</p>
+
+<input type="text" value="{{ deptname }}">
+
+<p [class]="className">Yep Angular</p>
+
+<input [type]="inpuType"><br>
+
+<button (click)="showMessage()">Click this to show a message</button>
+
+<select (change)="changeCourse()">
+    <optgroup label="College of Computer Studies">
+    <option>IT</option>
+    <option>EMT</option>
+    <option>TCM</option>
+    <option>CRIM</option>
+    <option>EDUC</option>
+</select>
+
+<br>
+
+<input type="text" [(ngModel)]="deptname">

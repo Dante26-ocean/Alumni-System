@@ -1,0 +1,13 @@
+<h2>Login</h2>
+
+<input [(ngModel)]="username" placeholder="Username">
+<br><br>
+
+<input type="password" [(ngModel)]="password" placeholder="Password">
+<br><br>
+
+<button (click)="onLogin()">Login</button>
+
+<p *ngIf="errorMessage" style="color:red">
+  {{ errorMessage }}
+</p>
